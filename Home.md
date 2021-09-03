@@ -10,9 +10,10 @@ Welcome to the React wiki!
 # リンク集
 ## [React公式サイト](https://ja.reactjs.org/)
 ### [チュートリアル](https://ja.reactjs.org/tutorial/tutorial.html)
-## Node.js
-### [MacにNode.jsをインストール（anyenv + nodenv編）](https://qiita.com/kyosuke5_20/items/eece817eb283fc9d214f)
-### [MacにNode.jsをインストール](https://qiita.com/kyosuke5_20/items/c5f68fc9d89b84c0df09)
+## 関連するソフトウェア
+### Node.js
+* [MacにNode.jsをインストール（anyenv + nodenv編）](https://qiita.com/kyosuke5_20/items/eece817eb283fc9d214f)
+* [MacにNode.jsをインストール](https://qiita.com/kyosuke5_20/items/c5f68fc9d89b84c0df09)
 ## Git and GitHub
 * [サル先生のGit入門〜バージョン管理を使いこなそう - Backlog](https://backlog.com/ja/git-tutorial/)
 * [今さら聞けない！GitHubの使い方【超初心者向け】](https://techacademy.jp/magazine/6235)
